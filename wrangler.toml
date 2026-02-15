@@ -1,4 +1,4 @@
-name = "persian-net-ai"
+name = "pnet"
 main = "index.js"
 compatibility_date = "2026-02-15"
 
